@@ -4,7 +4,7 @@
 ### Steps to run the Spring Boot Application
 1. Clone the git repository into local system.
 2. File > Open Projects from File systems > navigate to Schedule-Optimizer-Backend > Finish. <br/>
-![Eclipse Backend Folder Structure](https://github.com/se20z09/se20z09-Project/blob/master/Schedule_Optimizer/Files/Images/Eclipse_Backend_Setup.png)
+![Eclipse Backend Folder Structure](https://github.com/se20z09/se20z09-Project/blob/master/Schedule_Optimizer/Files/Images/Eclipse_Backend_Setup.PNG)
 3. Right click in [ScheduleOptimizerBackEndApplication.java](https://github.com/se20z09/se20z09-Project/blob/master/Schedule_Optimizer/SpringBoot/Schedule-Optimizer-BackEnd/src/main/java/com/schedule/app/ScheduleOptimizerBackEndApplication.java) > Run As > Java Application.
 4. View the APIs on [Swagger](http://localhost:8086/swagger-ui.html).
 
