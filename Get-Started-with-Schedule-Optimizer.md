@@ -15,4 +15,5 @@
 4. Headers > new terminal > <br/>
  - If you are running the application for the first time: npm install.
  - ng serve
-5. The Angular application is launched on localhost:4200.
+5. The Angular application is launched on localhost:4200.<br/><br/>
+![Expected Output](https://github.com/se20z09/se20z09-Project/blob/master/Schedule_Optimizer/Files/Images/expected_Output.PNG)
